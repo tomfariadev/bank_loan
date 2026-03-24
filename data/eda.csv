@@ -1,0 +1,17 @@
+,Variables,Dtypes,Number entries,Uniques,Missing value,Missing value percentage
+0,ID,int64,5000,5000,0,0.0
+1,Age,int64,5000,45,0,0.0
+2,Experience,int64,5000,47,0,0.0
+3,Income,int64,5000,162,0,0.0
+4,ZIP Code,int64,5000,467,0,0.0
+5,Family,int64,5000,4,0,0.0
+6,CCAvg,float64,5000,108,0,0.0
+7,Education,int64,5000,3,0,0.0
+8,Mortgage,int64,5000,347,0,0.0
+9,Personal Loan,int64,5000,2,0,0.0
+10,Securities Account,int64,5000,2,0,0.0
+11,CD Account,int64,5000,2,0,0.0
+12,Online,int64,5000,2,0,0.0
+13,CreditCard,int64,5000,2,0,0.0
+14,age_range,category,5000,6,0,0.0
+15,CCAvg_Annual,float64,5000,108,0,0.0
